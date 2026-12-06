@@ -100,24 +100,6 @@ npm run dist:win    # Portable unsigned Windows executable in release/
 
 Windows is validated locally. macOS/Linux build targets are configured, but have not been validated here. Unsigned builds may trigger SmartScreen or Gatekeeper. `release/`, `out/`, and `node_modules/` are ignored by git.
 
-## Versions
-
-Stable versions resolved from npm at implementation time, pinned in `package.json` and `package-lock.json`:
-
-| Package | Version |
-| --- | --- |
-| Electron | 44.5.1 |
-| Vue | 3.5.43 |
-| Fontsource Noto Sans Mono Variable | 5.3.0 |
-| Fontsource Material Symbols Rounded Variable | 5.3.8 |
-| Vite | 8.3.2 |
-| Vue Vite plugin | 6.0.9 |
-| vue-tsc | 3.3.11 |
-| TypeScript | 6.0.3 |
-| electron-builder | 26.15.3 |
-
-TypeScript 6.0.3 is intentional: the latest TypeScript 7.0.2 no longer exposes `typescript/lib/tsc`, which `vue-tsc` 3.3.11 still requires. The three requested frameworks use the latest stable versions. Vite is configured directly rather than using `electron-vite` 5, whose peer range does not support Vite 8.
-
 ## Architecture & privacy
 
 ```text

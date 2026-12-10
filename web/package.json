@@ -14,12 +14,12 @@
     "deploy": "bun run build && wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.8",
-    "@astrojs/sitemap": "^3.7.5",
-    "astro": "^7.4.12"
+    "@astrojs/cloudflare": "^14.4.10",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14"
   },
   "devDependencies": {
-    "wrangler": "^4.162.0"
+    "wrangler": "^4.171.0"
   },
   "overrides": {
     "@cloudflare/vite-plugin": "^1.46.0",
